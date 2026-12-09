@@ -40,6 +40,7 @@ Web業務系の開発を前提にしています。
 | `review-detailed-design.md` | 詳細設計書 |
 | `review-code.md` | ソースコード、単体テストコード |
 | `review-test-spec.md` | 試験仕様書 |
+| `review-test-report.md` | 試験成績書、不具合票 |
 | `review-release.md` | リリースノート、リリース手順書 |
 
 チェックリストは、レビューで見落とした問題が後の工程で見つかったときに、その観点を追加して育てます。

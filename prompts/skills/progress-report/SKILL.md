@@ -8,8 +8,9 @@ description: PMへの進捗報告を定型の形式で作成する。工程の�
 ## 手順
 
 1. `docs/project/status.md`、`docs/project/issues.md`、ゲート記録を読み、事実を確かめる。記憶や見込みで書かない。
-2. 下の形式で報告を作り、PMに伝える。
-3. 報告した内容と食い違いがあれば、`docs/project/status.md` を更新する。
+2. `docs/project/reports/` にある前回の報告を読む。なければ、今回が初回である。
+3. 下の形式で報告を作り、`docs/project/reports/YYYY-MM-DD.md` に保存して、PMに伝える。
+4. 報告した内容と食い違いがあれば、`docs/project/status.md` を更新する。
 
 ## 形式
 

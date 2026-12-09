@@ -20,7 +20,7 @@ description: 要件定義の工程を進める手順。お客様の企画書・�
 3. **未決事項をPMに確認する。** 返ってきた未決事項をまとめて、PMに質問する。1件ずつではなく、まとめて尋ねる。回答は決定ログに記録し、requirements-analyst に反映を依頼する。
 4. **レビューを依頼する。** reviewer に、要件定義書、入力資料、チェックリストのパスを渡す。
 5. **指摘を解消する。** 指摘を requirements-analyst に戻し、修正後に reviewer へ解消の確認を依頼する。
-6. **対応表を用意する。** `docs/project/traceability.md` に、すべての要件IDの行があることを確かめる。
+6. **対応表を用意する。** `docs/project/traceability.md` に、すべての要件IDの行を作る。対象外とした要件は、理由と決定IDを書く。
 7. **提出する。** `/submit-gate G1`
 
 ## 完了条件

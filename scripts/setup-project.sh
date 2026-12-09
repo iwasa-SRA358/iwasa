@@ -69,7 +69,7 @@ copy_if_absent "$SRC/templates/project/decisions.md"    "$DEST/docs/project/deci
 copy_if_absent "$SRC/templates/project/issues.md"       "$DEST/docs/project/issues.md"
 copy_if_absent "$SRC/templates/project/traceability.md" "$DEST/docs/project/traceability.md"
 
-for d in docs/project/gate-records docs/inputs docs/requirements docs/design/basic \
+for d in docs/project/gate-records docs/project/reports docs/test/reports/unit docs/inputs docs/requirements docs/design/basic \
          docs/design/detailed docs/test/specs docs/test/reports docs/bugs docs/changes \
          docs/reviews docs/release; do
   mkdir -p "$DEST/$d"
